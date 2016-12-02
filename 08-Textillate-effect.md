@@ -1,0 +1,1 @@
+The portfolio section makes use of [textillate](http://textillate.js.org) effect. You can play with the settings in `/assets/js/nas.js` at around the line 339 - within the function called `initTextillate`.
